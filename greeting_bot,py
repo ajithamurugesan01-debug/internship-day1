@@ -1,0 +1,10 @@
+print("Welcome to Greeting Bot!")
+
+while True:
+    name = input("Enter your name: ")
+
+    if name.lower() == "bye":
+        print("Goodbye! Have a nice day!")
+        break
+
+    print("Hello", name, "! Welcome!")

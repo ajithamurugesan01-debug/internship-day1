@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ## About
 This repository contains basic Python programs created during my internship.
 
@@ -16,4 +15,4 @@ This repository contains basic Python programs created during my internship.
 =======
 # internship-day1
 day1 task
->>>>>>> f9e9ed392f58b3be3cef28939897f1a2cfec49fc
+
